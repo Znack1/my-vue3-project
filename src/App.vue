@@ -1,6 +1,14 @@
+<!--
+ * @Descripttion: 
+ * @version: 
+ * @Author: zkc
+ * @Date: 2026-05-11 17:47:45
+ * @LastEditors: zkc
+ * @LastEditTime: 2026-05-11 19:40:02
+-->
 <template>
   <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <HelloWorld msg=" to Your Vue.js App"/>
 </template>
 
 <script>
