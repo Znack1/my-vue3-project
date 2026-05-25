@@ -25,7 +25,7 @@
         </el-menu-item>
         <el-menu-item index="/logs">
           <i class="iconfont icon-shujufenxizhongxin"></i>
-          <span >运行日志</span>
+          <span >运行日志测试</span>
         </el-menu-item>
         <el-menu-item index="/usermanager">
           <i class="iconfont icon-shujufenxizhongxin"></i>
