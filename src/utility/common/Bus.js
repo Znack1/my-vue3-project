@@ -4,13 +4,9 @@
  * @Author: zkc
  * @Date: 2022-12-04 00:36:34
  * @LastEditors: zkc
- * @LastEditTime: 2022-12-04 00:36:40
+ * @LastEditTime: 2026-05-12 00:48:23
  * @input: no param
  * @out: no param
  */
-import Bus from 'vue';
-let install = function (Vue) {
-    // 设置eventBus
-    Vue.prototype.bus = new Bus();
-}
-export default { install };
+import mitt from 'mitt';
+export const emitter = mitt();

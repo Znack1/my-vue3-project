@@ -4,31 +4,52 @@
  * @Author: zkc
  * @Date: 2026-05-11 17:47:45
  * @LastEditors: zkc
- * @LastEditTime: 2026-05-11 19:40:02
+ * @LastEditTime: 2026-05-12 23:50:29
 -->
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg=" to Your Vue.js App"/>
+    <!-- 非登录页显示 Header -->
+    <UCHeader v-if="showHeader" />
+
+    <!-- 主内容区 -->
+    <div class="divRouter" :class="{ 'no-header': !showHeader }">
+      <router-view />
+    </div>
 </template>
 
-<script>
-import HelloWorld from './components/HelloWorld.vue'
+<script setup>
+import { computed } from 'vue'
+import { useRoute } from 'vue-router'
+import UCHeader from './views/UCHeader.vue'
+import { SystemConfig } from './config/SystemConfig'
 
-export default {
-  name: 'App',
-  components: {
-    HelloWorld
-  }
-}
+SystemConfig.getInstance().init()
+
+
+const route = useRoute()
+
+const showHeader = computed(() => {
+  return route?.meta?.showHeader !== false
+})
+
 </script>
 
-<style>
+<style lang="less">
 #app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
+  width: 100%;
+  height: 100%;
+  font-family: 'Avenir', Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
+  background: #f4f3f9;
+}
+
+/* 主内容区域 */
+.divRouter {
+  width: 100%;
+  height: calc(100% - 60px);
+
+  &.no-header {
+    height: 100%;
+  }
 }
 </style>
