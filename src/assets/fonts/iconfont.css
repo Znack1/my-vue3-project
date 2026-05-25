@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3806062 */
+  src: url('iconfont.ttf?t=1670002383382') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-sousuoleimu:before {
+  content: "\e754";
+}
+
+.icon-shuaxin:before {
+  content: "\e8aa";
+}
+
+.icon-baocunbuju:before {
+  content: "\e629";
+}
+
+.icon-liebiao:before {
+  content: "\ec6b";
+}
+
